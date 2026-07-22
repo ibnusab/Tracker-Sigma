@@ -1,0 +1,6 @@
+{
+  "name": "Sigma Activity Tracker",
+  "description": "Sistem untuk mencatat, mengelola, memantau, dan menganalisis kegiatan harian, mingguan, dan bulanan dengan fitur analitik dan rekomendasi AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
